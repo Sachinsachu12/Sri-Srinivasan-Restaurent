@@ -11,6 +11,7 @@
   const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
   const dishCards = Array.from(document.querySelectorAll(".dish-card"));
   const copyAddressBtn = document.getElementById("copyAddressBtn");
+  const contactForm = document.getElementById("contactForm");
   const toastEl = document.getElementById("toast");
 
   let currentIndex = 0;
@@ -162,6 +163,24 @@
       } catch {
         showToast("Address: VXGP+HV7, Anaicut, Tamil Nadu 632101");
       }
+    });
+  }
+
+  if (contactForm) {
+    contactForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const name = document.getElementById("visitorName")?.value.trim() || "Guest";
+      const service = document.getElementById("serviceType")?.value || "Dine-In";
+      const note = document.getElementById("visitorNote")?.value.trim() || "";
+      const summary = `Sri Srinivasan Restaurant (${service}) — ${name}: ${note}`;
+
+      try {
+        await navigator.clipboard.writeText(summary);
+        showToast("Inquiry note copied! Share on Instagram or at the counter.");
+      } catch {
+        showToast(`Inquiry ready for ${name} (${service})`);
+      }
+      contactForm.reset();
     });
   }
 

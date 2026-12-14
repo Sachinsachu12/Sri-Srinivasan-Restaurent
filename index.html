@@ -40,10 +40,13 @@
           <span class="pill-num">02</span> Menu
         </button>
         <button type="button" class="nav-pill" data-page="2">
-          <span class="pill-num">03</span> Dining &amp; Services
+          <span class="pill-num">03</span> Gallery
         </button>
         <button type="button" class="nav-pill" data-page="3">
-          <span class="pill-num">04</span> Visit &amp; Reviews
+          <span class="pill-num">04</span> Dining
+        </button>
+        <button type="button" class="nav-pill" data-page="4">
+          <span class="pill-num">05</span> Contact
         </button>
       </nav>
 
@@ -79,11 +82,11 @@
 
           <div class="hero-actions">
             <button type="button" class="btn btn-primary" data-page="1">
-              Explore Menu Highlights
+              Explore Full Menu
               <span aria-hidden="true">→</span>
             </button>
-            <button type="button" class="btn btn-outline" data-page="3">
-              Hours &amp; Location
+            <button type="button" class="btn btn-outline" data-page="4">
+              Contact &amp; Hours
             </button>
             <a
               href="https://www.google.com/maps/search/?api=1&query=VXGP%2BHV7%2C+Anaicut%2C+Tamil+Nadu+632101"
@@ -111,7 +114,7 @@
           </div>
 
           <p class="mobile-swipe-hint" aria-hidden="true">
-            Swipe left or tap tabs below to browse pages →
+            Swipe left or tap tabs below to explore all 5 full pages →
           </p>
         </div>
 
@@ -131,8 +134,8 @@
       </div>
     </section>
 
-    <!-- PAGE 2: MENU HIGHLIGHTS -->
-    <section class="h-page h-page--menu" id="page-1" data-index="1" aria-label="Menu Highlights">
+    <!-- PAGE 2: FULL FOOD MENU -->
+    <section class="h-page h-page--menu" id="page-1" data-index="1" aria-label="Full Food Menu">
       <div class="page-inner menu-layout">
         <div class="section-header">
           <div>
@@ -140,12 +143,12 @@
               <span class="eyebrow-line" aria-hidden="true"></span>
               3 Cuisines · Budget-Friendly ₹1–200 Per Person
             </p>
-            <h2 class="section-title">Menu Highlights</h2>
-            <p class="menu-subnote">Freshly prepared South Indian tiffins, North Indian curries, Biryani &amp; Indo-Chinese favorites for breakfast, lunch, and dinner.</p>
+            <h2 class="section-title">Food Menu</h2>
+            <p class="menu-subnote">Freshly prepared South Indian tiffins, North Indian curries, Biryani &amp; Indo-Chinese favorites served across breakfast, lunch, and dinner.</p>
           </div>
 
           <div class="filter-tabs" role="tablist" aria-label="Filter dishes by cuisine">
-            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All (9)</button>
             <button type="button" class="filter-btn" data-filter="south" role="tab" aria-selected="false">South Indian</button>
             <button type="button" class="filter-btn" data-filter="north" role="tab" aria-selected="false">Biryani &amp; North</button>
             <button type="button" class="filter-btn" data-filter="chinese" role="tab" aria-selected="false">Chinese</button>
@@ -155,7 +158,7 @@
         <div class="dish-grid" id="dishGrid">
           <article class="dish-card" data-category="south">
             <div class="dish-img-wrap">
-              <img src="images/south-indian-tiffin.jpg" alt="Soft steamed idli and crispy golden masala dosa served on banana leaf with sambar and chutneys" loading="lazy" />
+              <img src="images/south-indian-tiffin.jpg" alt="Soft steamed idli served with sambar and chutneys" loading="lazy" />
               <span class="dish-tag tag-veg">Veg · South Indian</span>
             </div>
             <div class="dish-body">
@@ -169,7 +172,7 @@
 
           <article class="dish-card" data-category="south">
             <div class="dish-img-wrap">
-              <img src="images/south-indian-tiffin.jpg" alt="Crispy golden dosa and masala dosa with spiced potato filling" loading="lazy" />
+              <img src="images/south-indian-tiffin.jpg" alt="Crispy golden dosa and masala dosa" loading="lazy" />
               <span class="dish-tag tag-veg">Veg · South Indian</span>
             </div>
             <div class="dish-body">
@@ -178,6 +181,34 @@
                 <span class="dish-meal">All Day</span>
               </div>
               <p>Crisp golden fermented crepes—enjoyed classic plain or filled with savory turmeric potato masala.</p>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="south">
+            <div class="dish-img-wrap">
+              <img src="images/hero-sri-srinivasan.jpg" alt="South Indian breakfast tiffin with vada and pongal" loading="lazy" />
+              <span class="dish-tag tag-veg">Veg · South Indian</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Medu Vada &amp; Pongal</h3>
+                <span class="dish-meal">Breakfast</span>
+              </div>
+              <p>Crispy golden lentil doughnuts and comforting ghee-tempered pongal served fresh from 7:00 AM.</p>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="south">
+            <div class="dish-img-wrap">
+              <img src="images/hero-sri-srinivasan.jpg" alt="South Indian meals and parotta platter" loading="lazy" />
+              <span class="dish-tag tag-both">Veg &amp; Non-Veg</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Meals &amp; Parotta</h3>
+                <span class="dish-meal">Lunch &amp; Dinner</span>
+              </div>
+              <p>Wholesome Tamil Nadu style lunch meals and flaky layered parotta paired with veg kurma or non-veg salna.</p>
             </div>
           </article>
 
@@ -195,6 +226,34 @@
             </div>
           </article>
 
+          <article class="dish-card" data-category="north">
+            <div class="dish-img-wrap">
+              <img src="images/north-indian-meal.jpg" alt="Butter naan and creamy paneer butter masala" loading="lazy" />
+              <span class="dish-tag tag-veg">Veg · North Indian</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Butter Naan &amp; Paneer Masala</h3>
+                <span class="dish-meal">Lunch &amp; Dinner</span>
+              </div>
+              <p>Soft, blistered tandoori-style naan served alongside rich, creamy tomato-cashew paneer gravy.</p>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="north">
+            <div class="dish-img-wrap">
+              <img src="images/north-indian-meal.jpg" alt="Spiced chicken curry with jeera rice" loading="lazy" />
+              <span class="dish-tag tag-nonveg">Non-Veg · North Indian</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Chicken Curry &amp; Jeera Rice</h3>
+                <span class="dish-meal">Lunch &amp; Dinner</span>
+              </div>
+              <p>Slow-simmered spiced chicken masala paired with fragrant cumin-tempered basmati rice.</p>
+            </div>
+          </article>
+
           <article class="dish-card" data-category="chinese">
             <div class="dish-img-wrap">
               <img src="images/gobi-manchurian.jpg" alt="Crispy Indo-Chinese Gobi Manchurian tossed with spring onions" loading="lazy" />
@@ -209,25 +268,85 @@
             </div>
           </article>
 
-          <article class="dish-card" data-category="north">
+          <article class="dish-card" data-category="chinese">
             <div class="dish-img-wrap">
-              <img src="images/north-indian-meal.jpg" alt="North Indian meal with naan, rich curries, and jeera rice" loading="lazy" />
+              <img src="images/gobi-manchurian.jpg" alt="Indo-Chinese fried rice and noodles" loading="lazy" />
               <span class="dish-tag tag-both">Veg &amp; Non-Veg</span>
             </div>
             <div class="dish-body">
               <div class="dish-head">
-                <h3>North Indian Curries &amp; Breads</h3>
-                <span class="dish-meal">Lunch &amp; Dinner</span>
+                <h3>Fried Rice &amp; Hakka Noodles</h3>
+                <span class="dish-meal">Evening &amp; Dinner</span>
               </div>
-              <p>Hearty North Indian gravies and warm flatbreads crafted to satisfy both vegetarian and non-vegetarian diners.</p>
+              <p>High-flame wok-tossed rice and noodles with crisp vegetables or chicken, served hot with chili sauce.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PAGE 3: DINING & SERVICES -->
-    <section class="h-page h-page--dining" id="page-2" data-index="2" aria-label="Dining and Services">
+    <!-- PAGE 3: PHOTO GALLERY -->
+    <section class="h-page h-page--gallery" id="page-2" data-index="2" aria-label="Photo Gallery">
+      <div class="page-inner gallery-layout">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              From Our Kitchen &amp; Dining Room
+            </p>
+            <h2 class="section-title">Dish &amp; Dining Gallery</h2>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" data-page="1">
+            View Full Menu →
+          </button>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--wide">
+            <img src="images/hero-sri-srinivasan.jpg" alt="Casual dining table with traditional South Indian tableware" loading="lazy" />
+            <figcaption>
+              <strong>Casual Dining Room</strong>
+              <span>Welcoming space for groups, families, kids &amp; solo diners</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="images/south-indian-tiffin.jpg" alt="Idli and Masala Dosa on banana leaf" loading="lazy" />
+            <figcaption>
+              <strong>Morning &amp; Evening Tiffin</strong>
+              <span>Idli, Dosa &amp; Masala Dosa</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="images/biryani-special.jpg" alt="Traditional spiced biryani pot" loading="lazy" />
+            <figcaption>
+              <strong>Signature Biryani</strong>
+              <span>Served with cool raita &amp; salna</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="images/gobi-manchurian.jpg" alt="Crispy Gobi Manchurian" loading="lazy" />
+            <figcaption>
+              <strong>Indo-Chinese Favorites</strong>
+              <span>Crispy Gobi Manchurian &amp; wok specials</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="images/north-indian-meal.jpg" alt="North Indian curries and butter naan" loading="lazy" />
+            <figcaption>
+              <strong>North Indian Kitchen</strong>
+              <span>Naan, curries &amp; jeera rice</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: DINING & SERVICES -->
+    <section class="h-page h-page--dining" id="page-3" data-index="3" aria-label="Dining and Services">
       <div class="page-inner dining-grid">
         <div class="dining-visual">
           <div class="collage">
@@ -293,15 +412,15 @@
       </div>
     </section>
 
-    <!-- PAGE 4: VISIT, REVIEWS & CONTACT -->
-    <section class="h-page h-page--visit" id="page-3" data-index="3" aria-label="Visit and Reviews">
+    <!-- PAGE 5: CONTACT, LOCATION & REVIEWS -->
+    <section class="h-page h-page--visit" id="page-4" data-index="4" aria-label="Contact, Location and Reviews">
       <div class="page-inner visit-grid">
         <div class="visit-info">
           <p class="eyebrow">
             <span class="eyebrow-line" aria-hidden="true"></span>
-            Visit Us in Anaicut
+            Contact &amp; Location
           </p>
-          <h2 class="section-title">Location, Hours &amp; Socials</h2>
+          <h2 class="section-title">Get in Touch &amp; Visit</h2>
 
           <div class="info-box">
             <div class="info-row">
@@ -309,7 +428,7 @@
               <div class="info-address-row">
                 <p class="info-value">
                   VXGP+HV7, Anaicut, Tamil Nadu 632101<br />
-                  <span class="muted">(Also listed at K. Natarajan Business Complex, Anaicut)</span>
+                  <span class="muted">(K. Natarajan Business Complex, Anaicut, Vellore)</span>
                 </p>
                 <button type="button" class="copy-btn" id="copyAddressBtn" aria-label="Copy restaurant address">
                   Copy Address
@@ -317,12 +436,17 @@
               </div>
             </div>
             <div class="info-row">
-              <span class="info-label">Opening Hours</span>
-              <p class="info-value">Open Daily · 7:00 AM – 11:00 PM</p>
+              <span class="info-label">Opening Hours &amp; Price</span>
+              <p class="info-value">Open Daily · 7:00 AM – 11:00 PM · Around ₹1–200 / person</p>
             </div>
             <div class="info-row">
-              <span class="info-label">Typical Spend</span>
-              <p class="info-value">Around ₹1–200 per person (Veg &amp; Non-Veg)</p>
+              <span class="info-label">Direct Contact &amp; Updates</span>
+              <p class="info-value">
+                Reach out or view latest contact details on
+                <a href="https://www.instagram.com/srinivasan_restaurant_anaicut/" target="_blank" rel="noopener noreferrer" class="inline-link">Instagram</a>
+                or their
+                <a href="https://www.justdial.com/Vellore/Sri-Srinivasan-Restaurant-Anaicut/9999PX416-X416-241030021446-U9F7_BZDET" target="_blank" rel="noopener noreferrer" class="inline-link">Justdial listing</a>.
+              </p>
             </div>
           </div>
 
@@ -349,7 +473,7 @@
               rel="noopener noreferrer"
               class="social-btn"
             >
-              Justdial Listing ↗
+              Justdial ↗
             </a>
             <a
               href="https://www.google.com/search?kgmid=%2Fg%2F11lp62gpr5"
@@ -362,40 +486,51 @@
           </div>
         </div>
 
-        <div class="reviews-panel">
-          <div class="reviews-card">
-            <p class="eyebrow">
-              <span class="eyebrow-line" aria-hidden="true"></span>
-              Balanced Diner Snapshot
-            </p>
-            <h3>What Diners Say</h3>
-            <p class="reviews-summary">
-              Public feedback for Sri Srinivasan Restaurant is mixed, reflecting both everyday strengths and areas where guests expect more consistency:
-            </p>
+        <div class="contact-right-col">
+          <div class="contact-card">
+            <h3>Quick Inquiry / Table Note</h3>
+            <p class="contact-sub">Plan a group meal or takeout note before heading over.</p>
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <label class="form-field">
+                  <span>Your Name</span>
+                  <input type="text" id="visitorName" placeholder="e.g., Karthik" required />
+                </label>
+                <label class="form-field">
+                  <span>Service</span>
+                  <select id="serviceType">
+                    <option value="Dine-In">Dine-In</option>
+                    <option value="Takeout">Takeout</option>
+                    <option value="Delivery">Delivery</option>
+                  </select>
+                </label>
+              </div>
+              <label class="form-field">
+                <span>Dish / Group Note</span>
+                <input type="text" id="visitorNote" placeholder="e.g., 4 guests for lunch biryani &amp; gobi manchurian" required />
+              </label>
+              <button type="submit" class="btn btn-primary btn-sm">Prepare Inquiry Note</button>
+            </form>
+          </div>
 
+          <div class="reviews-card">
+            <h3>What Diners Say</h3>
             <div class="feedback-list">
               <div class="feedback-item feedback-item--pos">
                 <span class="feedback-badge">Praised</span>
                 <div>
                   <h4>Quick Service &amp; Fresh Taste</h4>
-                  <p>Diners highlight prompt table service and freshly prepared, tasty staples like idli, dosa, biryani, and gobi manchurian.</p>
+                  <p>Diners highlight prompt service and freshly prepared, tasty staples like idli, dosa, biryani, and gobi manchurian.</p>
                 </div>
               </div>
 
               <div class="feedback-item feedback-item--note">
-                <span class="feedback-badge">Feedback</span>
+                <span class="feedback-badge">Mixed</span>
                 <div>
                   <h4>Quality &amp; Hygiene Concerns</h4>
                   <p>Some visitors have raised concerns regarding food quality consistency and hygiene standards.</p>
                 </div>
               </div>
-            </div>
-
-            <div class="reviews-footer">
-              <button type="button" class="btn btn-outline btn-sm" data-page="0">
-                ← Back to Overview
-              </button>
-              <span class="muted">Anaicut, Vellore · Tamil Nadu</span>
             </div>
           </div>
         </div>
@@ -403,7 +538,7 @@
     </section>
   </main>
 
-  <!-- Floating Horizontal Page Controls -->
+  <!-- Floating Horizontal Page Controls (Desktop) -->
   <div class="deck-controls" aria-label="Slide controls">
     <button type="button" class="ctrl-arrow" id="prevPageBtn" aria-label="Previous page">
       ←
@@ -411,32 +546,37 @@
     <div class="ctrl-dots" id="ctrlDots" role="tablist" aria-label="Page indicators">
       <button type="button" class="dot-btn is-active" data-page="0" aria-label="Page 1: Overview"></button>
       <button type="button" class="dot-btn" data-page="1" aria-label="Page 2: Menu"></button>
-      <button type="button" class="dot-btn" data-page="2" aria-label="Page 3: Dining & Services"></button>
-      <button type="button" class="dot-btn" data-page="3" aria-label="Page 4: Visit & Reviews"></button>
+      <button type="button" class="dot-btn" data-page="2" aria-label="Page 3: Gallery"></button>
+      <button type="button" class="dot-btn" data-page="3" aria-label="Page 4: Dining & Services"></button>
+      <button type="button" class="dot-btn" data-page="4" aria-label="Page 5: Contact & Reviews"></button>
     </div>
-    <span class="ctrl-counter" id="pageCounter">01 / 04</span>
+    <span class="ctrl-counter" id="pageCounter">01 / 05</span>
     <button type="button" class="ctrl-arrow" id="nextPageBtn" aria-label="Next page">
       →
     </button>
   </div>
 
-  <!-- Mobile App Bottom Tab Bar (shown on mobile/tablet) -->
+  <!-- Mobile App Bottom Tab Bar (Full-Page Mobile App Navigation) -->
   <nav class="mobile-app-bar" aria-label="Mobile app navigation">
     <button type="button" class="app-tab is-active" data-page="0">
       <span class="app-tab-icon" aria-hidden="true">🏠</span>
-      <span class="app-tab-label">Overview</span>
+      <span class="app-tab-label">Home</span>
     </button>
     <button type="button" class="app-tab" data-page="1">
       <span class="app-tab-icon" aria-hidden="true">🍛</span>
       <span class="app-tab-label">Menu</span>
     </button>
     <button type="button" class="app-tab" data-page="2">
+      <span class="app-tab-icon" aria-hidden="true">📸</span>
+      <span class="app-tab-label">Gallery</span>
+    </button>
+    <button type="button" class="app-tab" data-page="3">
       <span class="app-tab-icon" aria-hidden="true">🍽️</span>
       <span class="app-tab-label">Dining</span>
     </button>
-    <button type="button" class="app-tab" data-page="3">
-      <span class="app-tab-icon" aria-hidden="true">📍</span>
-      <span class="app-tab-label">Visit</span>
+    <button type="button" class="app-tab" data-page="4">
+      <span class="app-tab-icon" aria-hidden="true">📞</span>
+      <span class="app-tab-label">Contact</span>
     </button>
   </nav>
 
