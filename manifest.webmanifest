@@ -1,0 +1,16 @@
+{
+  "name": "Sri Srinivasan Restaurant — Anaicut",
+  "short_name": "Sri Srinivasan",
+  "description": "Casual veg and non-veg eatery in Anaicut, Vellore serving South Indian, North Indian, and Chinese dishes daily from 7:00 AM to 11:00 PM.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#18120e",
+  "icons": [
+    {
+      "src": "images/hero-sri-srinivasan.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

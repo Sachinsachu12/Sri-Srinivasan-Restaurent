@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#18120e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Sri Srinivasan Restaurant — Anaicut, Vellore</title>
+  <meta
+    name="description"
+    content="Sri Srinivasan Restaurant in Anaicut, Vellore — casual veg and non-veg eatery serving South Indian, North Indian, and Chinese dishes daily from 7:00 AM to 11:00 PM."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Top Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" data-page="0" aria-label="Go to Overview page">
+        <span class="brand-badge" aria-hidden="true">SS</span>
+        <span class="brand-copy">
+          <span class="brand-name">Sri Srinivasan</span>
+          <span class="brand-sub">Anaicut · Vellore</span>
+        </span>
+      </button>
+
+      <nav class="page-nav" aria-label="Horizontal page navigation">
+        <button type="button" class="nav-pill is-active" data-page="0">
+          <span class="pill-num">01</span> Overview
+        </button>
+        <button type="button" class="nav-pill" data-page="1">
+          <span class="pill-num">02</span> Menu
+        </button>
+        <button type="button" class="nav-pill" data-page="2">
+          <span class="pill-num">03</span> Dining &amp; Services
+        </button>
+        <button type="button" class="nav-pill" data-page="3">
+          <span class="pill-num">04</span> Visit &amp; Reviews
+        </button>
+      </nav>
+
+      <div class="topbar-meta">
+        <span class="status-chip">
+          <span class="status-dot" aria-hidden="true"></span>
+          Daily 7 AM – 11 PM
+        </span>
+        <span class="price-chip">₹1–200 / person</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Horizontal Paged Deck -->
+  <main class="horizontal-deck" id="horizontalDeck" aria-label="Restaurant pages">
+    <!-- PAGE 1: OVERVIEW / HERO -->
+    <section class="h-page h-page--hero" id="page-0" data-index="0" aria-label="Overview">
+      <div class="page-inner hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            K. Natarajan Business Complex · Anaicut, Vellore
+          </p>
+          <h1 class="hero-title">
+            Sri Srinivasan<br />
+            <em>Restaurant</em>
+          </h1>
+          <p class="hero-desc">
+            A casual veg and non-veg eatery in Anaicut serving freshly prepared
+            <strong>South Indian</strong>, <strong>North Indian</strong>, and
+            <strong>Chinese</strong> dishes for breakfast, lunch, and dinner.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-page="1">
+              Explore Menu Highlights
+              <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="btn btn-outline" data-page="3">
+              Hours &amp; Location
+            </button>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=VXGP%2BHV7%2C+Anaicut%2C+Tamil+Nadu+632101"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Directions ↗
+            </a>
+          </div>
+
+          <div class="fact-strip">
+            <div class="fact-item">
+              <span class="fact-label">Open Daily</span>
+              <span class="fact-value">7:00 AM – 11:00 PM</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Typical Price</span>
+              <span class="fact-value">₹1 – ₹200 / person</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Kitchen</span>
+              <span class="fact-value">Veg &amp; Non-Veg</span>
+            </div>
+          </div>
+
+          <p class="mobile-swipe-hint" aria-hidden="true">
+            Swipe left or tap tabs below to browse pages →
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img
+              src="images/hero-sri-srinivasan.jpg"
+              alt="Warm casual dining spread at Sri Srinivasan Restaurant in Anaicut with traditional South Indian tableware"
+              class="hero-img"
+            />
+            <figcaption class="hero-caption">
+              <span>Breakfast · Lunch · Dinner</span>
+              <span>Dine-in · Takeout · Delivery</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: MENU HIGHLIGHTS -->
+    <section class="h-page h-page--menu" id="page-1" data-index="1" aria-label="Menu Highlights">
+      <div class="page-inner menu-layout">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              3 Cuisines · Budget-Friendly ₹1–200 Per Person
+            </p>
+            <h2 class="section-title">Menu Highlights</h2>
+            <p class="menu-subnote">Freshly prepared South Indian tiffins, North Indian curries, Biryani &amp; Indo-Chinese favorites for breakfast, lunch, and dinner.</p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter dishes by cuisine">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="south" role="tab" aria-selected="false">South Indian</button>
+            <button type="button" class="filter-btn" data-filter="north" role="tab" aria-selected="false">Biryani &amp; North</button>
+            <button type="button" class="filter-btn" data-filter="chinese" role="tab" aria-selected="false">Chinese</button>
+          </div>
+        </div>
+
+        <div class="dish-grid" id="dishGrid">
+          <article class="dish-card" data-category="south">
+            <div class="dish-img-wrap">
+              <img src="images/south-indian-tiffin.jpg" alt="Soft steamed idli and crispy golden masala dosa served on banana leaf with sambar and chutneys" loading="lazy" />
+              <span class="dish-tag tag-veg">Veg · South Indian</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Idli &amp; Sambar</h3>
+                <span class="dish-meal">Breakfast &amp; Dinner</span>
+              </div>
+              <p>Fluffy steamed rice cakes served hot with aromatic lentil sambar and fresh coconut &amp; tomato chutneys.</p>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="south">
+            <div class="dish-img-wrap">
+              <img src="images/south-indian-tiffin.jpg" alt="Crispy golden dosa and masala dosa with spiced potato filling" loading="lazy" />
+              <span class="dish-tag tag-veg">Veg · South Indian</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Dosa &amp; Masala Dosa</h3>
+                <span class="dish-meal">All Day</span>
+              </div>
+              <p>Crisp golden fermented crepes—enjoyed classic plain or filled with savory turmeric potato masala.</p>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="north">
+            <div class="dish-img-wrap">
+              <img src="images/biryani-special.jpg" alt="Fragrant biryani served in a traditional pot with raita and salna" loading="lazy" />
+              <span class="dish-tag tag-both">Veg &amp; Non-Veg</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Signature Biryani</h3>
+                <span class="dish-meal">Lunch &amp; Dinner</span>
+              </div>
+              <p>Aromatic spiced rice layered with tender herbs and traditional spices, paired with cool raita and salna.</p>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="chinese">
+            <div class="dish-img-wrap">
+              <img src="images/gobi-manchurian.jpg" alt="Crispy Indo-Chinese Gobi Manchurian tossed with spring onions" loading="lazy" />
+              <span class="dish-tag tag-veg">Veg · Chinese</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>Gobi Manchurian</h3>
+                <span class="dish-meal">Lunch &amp; Dinner</span>
+              </div>
+              <p>Crispy cauliflower florets wok-tossed in a tangy, garlicky soy-chili glaze with fresh spring onions.</p>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="north">
+            <div class="dish-img-wrap">
+              <img src="images/north-indian-meal.jpg" alt="North Indian meal with naan, rich curries, and jeera rice" loading="lazy" />
+              <span class="dish-tag tag-both">Veg &amp; Non-Veg</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-head">
+                <h3>North Indian Curries &amp; Breads</h3>
+                <span class="dish-meal">Lunch &amp; Dinner</span>
+              </div>
+              <p>Hearty North Indian gravies and warm flatbreads crafted to satisfy both vegetarian and non-vegetarian diners.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: DINING & SERVICES -->
+    <section class="h-page h-page--dining" id="page-2" data-index="2" aria-label="Dining and Services">
+      <div class="page-inner dining-grid">
+        <div class="dining-visual">
+          <div class="collage">
+            <figure class="collage-main">
+              <img src="images/north-indian-meal.jpg" alt="Freshly plated North Indian and multi-cuisine dishes" loading="lazy" />
+            </figure>
+            <figure class="collage-sub">
+              <img src="images/biryani-special.jpg" alt="Hot biryani ready for dine-in or takeout" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+
+        <div class="dining-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Hospitality &amp; Convenience
+          </p>
+          <h2 class="section-title">Built for Everyday Dining</h2>
+          <p class="section-lead">
+            Whether you are stopping in for an early 7:00 AM tiffin, picking up family lunch, or ordering dinner, Sri Srinivasan Restaurant offers a relaxed, casual setting for every occasion.
+          </p>
+
+          <div class="service-cards">
+            <div class="service-card">
+              <span class="service-icon" aria-hidden="true">🍽️</span>
+              <div>
+                <h3>Dine-In, Takeout &amp; Delivery</h3>
+                <p>Flexible service options for quick solo meals, family packs, and local delivery.</p>
+              </div>
+            </div>
+
+            <div class="service-card">
+              <span class="service-icon" aria-hidden="true">👨‍👩‍👧‍👦</span>
+              <div>
+                <h3>Groups, Kids &amp; Solo Dining</h3>
+                <p>Casual seating welcoming families with children, group outings, and solo diners.</p>
+              </div>
+            </div>
+
+            <div class="service-card">
+              <span class="service-icon" aria-hidden="true">🅿️</span>
+              <div>
+                <h3>Parking Available</h3>
+                <p>Convenient parking access right at K. Natarajan Business Complex, Anaicut.</p>
+              </div>
+            </div>
+
+            <div class="service-card">
+              <span class="service-icon" aria-hidden="true">⏰</span>
+              <div>
+                <h3>Breakfast, Lunch &amp; Dinner</h3>
+                <p>Open every day from 7:00 AM to 11:00 PM with budget-friendly ₹1–200 pricing.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="extra-guide">
+            <span class="guide-pill">🌿 Veg &amp; Non-Veg Kitchen</span>
+            <span class="guide-pill">⚡ Known for Quick Service</span>
+            <span class="guide-pill">📍 Anaicut Main Area</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: VISIT, REVIEWS & CONTACT -->
+    <section class="h-page h-page--visit" id="page-3" data-index="3" aria-label="Visit and Reviews">
+      <div class="page-inner visit-grid">
+        <div class="visit-info">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            Visit Us in Anaicut
+          </p>
+          <h2 class="section-title">Location, Hours &amp; Socials</h2>
+
+          <div class="info-box">
+            <div class="info-row">
+              <span class="info-label">Address</span>
+              <div class="info-address-row">
+                <p class="info-value">
+                  VXGP+HV7, Anaicut, Tamil Nadu 632101<br />
+                  <span class="muted">(Also listed at K. Natarajan Business Complex, Anaicut)</span>
+                </p>
+                <button type="button" class="copy-btn" id="copyAddressBtn" aria-label="Copy restaurant address">
+                  Copy Address
+                </button>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Opening Hours</span>
+              <p class="info-value">Open Daily · 7:00 AM – 11:00 PM</p>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Typical Spend</span>
+              <p class="info-value">Around ₹1–200 per person (Veg &amp; Non-Veg)</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=VXGP%2BHV7%2C+Anaicut%2C+Tamil+Nadu+632101"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--ig"
+            >
+              Open in Maps ↗
+            </a>
+            <a
+              href="https://www.instagram.com/srinivasan_restaurant_anaicut/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+            >
+              Instagram ↗
+            </a>
+            <a
+              href="https://www.justdial.com/Vellore/Sri-Srinivasan-Restaurant-Anaicut/9999PX416-X416-241030021446-U9F7_BZDET"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+            >
+              Justdial Listing ↗
+            </a>
+            <a
+              href="https://www.google.com/search?kgmid=%2Fg%2F11lp62gpr5"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+            >
+              Google Profile ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="reviews-panel">
+          <div class="reviews-card">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Balanced Diner Snapshot
+            </p>
+            <h3>What Diners Say</h3>
+            <p class="reviews-summary">
+              Public feedback for Sri Srinivasan Restaurant is mixed, reflecting both everyday strengths and areas where guests expect more consistency:
+            </p>
+
+            <div class="feedback-list">
+              <div class="feedback-item feedback-item--pos">
+                <span class="feedback-badge">Praised</span>
+                <div>
+                  <h4>Quick Service &amp; Fresh Taste</h4>
+                  <p>Diners highlight prompt table service and freshly prepared, tasty staples like idli, dosa, biryani, and gobi manchurian.</p>
+                </div>
+              </div>
+
+              <div class="feedback-item feedback-item--note">
+                <span class="feedback-badge">Feedback</span>
+                <div>
+                  <h4>Quality &amp; Hygiene Concerns</h4>
+                  <p>Some visitors have raised concerns regarding food quality consistency and hygiene standards.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="reviews-footer">
+              <button type="button" class="btn btn-outline btn-sm" data-page="0">
+                ← Back to Overview
+              </button>
+              <span class="muted">Anaicut, Vellore · Tamil Nadu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Horizontal Page Controls -->
+  <div class="deck-controls" aria-label="Slide controls">
+    <button type="button" class="ctrl-arrow" id="prevPageBtn" aria-label="Previous page">
+      ←
+    </button>
+    <div class="ctrl-dots" id="ctrlDots" role="tablist" aria-label="Page indicators">
+      <button type="button" class="dot-btn is-active" data-page="0" aria-label="Page 1: Overview"></button>
+      <button type="button" class="dot-btn" data-page="1" aria-label="Page 2: Menu"></button>
+      <button type="button" class="dot-btn" data-page="2" aria-label="Page 3: Dining & Services"></button>
+      <button type="button" class="dot-btn" data-page="3" aria-label="Page 4: Visit & Reviews"></button>
+    </div>
+    <span class="ctrl-counter" id="pageCounter">01 / 04</span>
+    <button type="button" class="ctrl-arrow" id="nextPageBtn" aria-label="Next page">
+      →
+    </button>
+  </div>
+
+  <!-- Mobile App Bottom Tab Bar (shown on mobile/tablet) -->
+  <nav class="mobile-app-bar" aria-label="Mobile app navigation">
+    <button type="button" class="app-tab is-active" data-page="0">
+      <span class="app-tab-icon" aria-hidden="true">🏠</span>
+      <span class="app-tab-label">Overview</span>
+    </button>
+    <button type="button" class="app-tab" data-page="1">
+      <span class="app-tab-icon" aria-hidden="true">🍛</span>
+      <span class="app-tab-label">Menu</span>
+    </button>
+    <button type="button" class="app-tab" data-page="2">
+      <span class="app-tab-icon" aria-hidden="true">🍽️</span>
+      <span class="app-tab-label">Dining</span>
+    </button>
+    <button type="button" class="app-tab" data-page="3">
+      <span class="app-tab-icon" aria-hidden="true">📍</span>
+      <span class="app-tab-label">Visit</span>
+    </button>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
